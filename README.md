@@ -1,7 +1,7 @@
+![REWEAR LAB](rewear-banner.gif)
 
 # RE:WEAR LAB
 ### Turning old clothes into new opportunities.
-
 ![HubSpot](https://img.shields.io/badge/HubSpot-CRM-FF7A59)
 ![Excel](https://img.shields.io/badge/Microsoft-Excel-217346)
 ![Project](https://img.shields.io/badge/Project-Marketing_Automation-242424)
