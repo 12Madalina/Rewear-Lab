@@ -3,8 +3,6 @@
 
 ![REWEAR LAB](rewear-banner.gif)
 
-# RE:WEAR LAB
-
 *Turning old clothes into new opportunities.*
 
 ![HubSpot](https://img.shields.io/badge/HubSpot-CRM-B49A7D?style=flat-square&logo=hubspot)
@@ -25,20 +23,11 @@ How can a fashion upcycling brand turn initial customer interest into qualified 
 
 I designed and implemented a CRM system for RE:WEAR LAB, a fictional brand that transforms old clothes into unique, personalized pieces.
 
-The objective was to connect customer acquisition, lead qualification, automated communication and marketing analytics.
+The objective was to connect lead generation, customer qualification, automated communication and sales management.
 
 ## 02 / The System
 
 ![Customer Journey and CRM System](system-flow.png)
-
-| Area | What I implemented |
-|:---|:---|
-| Lead Generation | Free creative consultation form |
-| CRM | Contact management and custom properties |
-| Lead Qualification | Scoring and dynamic segmentation |
-| Automation | Instant confirmation email |
-| Sales | Customized sales pipeline |
-| Analytics | HubSpot and Excel dashboards |
 
 ## 03 / Results at a Glance
 
@@ -52,22 +41,22 @@ The objective was to connect customer acquisition, lead qualification, automated
 
 > Successfully implemented and tested an automated confirmation email in HubSpot.
 
-All results are based on demonstration data and simulated commercial scenarios.
+*Demonstration project using test data and simulated commercial scenarios.*
 
 ---
 
 ## 04 / Explore My Work
 
-*Expand each section to discover the strategy, implementation and project evidence.*
+*Expand each section to explore the strategy, implementation and project evidence.*
 
 <details>
 <summary><b>01 — Marketing Strategy & Lead Generation</b></summary>
 
-### The customer
+### Target audience
 
-A fashion-conscious individual interested in personalization, creative expression and clothing reuse.
+Fashion-conscious individuals interested in personalization, creative expression and clothing reuse.
 
-### The strategy
+### Acquisition strategy
 
 - Proposed channel: Instagram before-and-after content.
 - Lead magnet: Free creative consultation.
@@ -75,7 +64,7 @@ A fashion-conscious individual interested in personalization, creative expressio
 
 ### Implementation
 
-I created and published a HubSpot form to collect consultation requests.
+I created and published a HubSpot form to capture consultation requests.
 
 ![Lead generation form](form.png)
 
@@ -105,7 +94,7 @@ I designed a scoring system based on customer behavior and purchase intent.
 
 Scores and categories are updated manually. HubSpot automatically updates segment membership when the assigned category changes.
 
-**Business value:** More relevant communication and better lead prioritization.
+**Business value:** Better lead prioritization and more relevant customer communication.
 
 </details>
 
@@ -118,11 +107,9 @@ Scores and categories are updated manually. HubSpot automatically updates segmen
 
 The confirmation email requests garment photographs and personalization preferences.
 
-The workflow was successfully activated and tested through an actual email delivery.
+The workflow was successfully activated and validated through an actual email delivery test.
 
 ### Follow-up strategy
-
-For incomplete requests, I designed the following process:
 
 | Condition | Action |
 |:---|:---|
@@ -131,7 +118,7 @@ For incomplete requests, I designed the following process:
 
 The follow-up process is managed manually through CRM tasks and a reusable email template.
 
-**Business value:** Faster initial communication and fewer repetitive administrative tasks.
+**Business value:** Faster communication and fewer repetitive administrative tasks.
 
 </details>
 
@@ -162,7 +149,7 @@ Current stage: **Evaluation in progress**
 
 ![Sales pipeline report](deal.png)
 
-Financial figures are illustrative estimates, not realized revenue.
+*Financial figures are illustrative estimates, not realized revenue.*
 
 </details>
 
@@ -177,11 +164,7 @@ I created reports to monitor email performance, contact sources and sales opport
 
 ### Excel Dashboard
 
-I visualized CRM data through three reports:
-
-- Contact Sources
-- Lead Categories
-- Sales Pipeline
+I visualized CRM data through three reports: Contact Sources, Lead Categories and Sales Pipeline.
 
 ![Excel dashboard](excel.png)
 
@@ -192,7 +175,7 @@ I visualized CRM data through three reports:
 - One simulated sales opportunity reached the evaluation stage.
 - One automated confirmation email was successfully tested.
 
-These figures demonstrate the functionality of the system, not the performance of a real marketing campaign.
+These figures demonstrate system functionality, not the performance of a real marketing campaign.
 
 </details>
 
@@ -219,6 +202,3 @@ An independent marketing portfolio project built with HubSpot CRM and Microsoft 
 *RE:WEAR LAB · 2026*
 
 </div>
-
-
-```
